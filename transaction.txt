@@ -1,0 +1,2 @@
+work|paycheck|2000.0|Income
+rent|rent|1000.0|Expense
